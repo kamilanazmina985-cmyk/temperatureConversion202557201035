@@ -88,7 +88,7 @@ public class frameBelahKetupat extends javax.swing.JFrame {
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(0, 204, 255));
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel1.setText("JAJAR GENJANG");
+        jLabel1.setText("BELAH KETUPAT");
 
         btnKembali.setText("kembali");
         btnKembali.addActionListener(new java.awt.event.ActionListener() {
